@@ -20,6 +20,7 @@ I'm building [Bipe](https://bipe.chat), a messenger for Brazil. The rest of my c
 
 | | |
 |---|---|
+| [factory](https://github.com/michellzappa/factory) | The rules my apps follow, in one place: changelogs, agent runs from issue to merge, which failures email me. Each app keeps only what is different about it. |
 | [headroom](https://github.com/michellzappa/headroom) | Local-first AI coding quotas and ship status, on your menu bar, iPhone, Watch and an ESP32 desk display. |
 | [helm](https://github.com/michellzappa/helm) | Observability dashboard for OpenClaw. Reads your local workspace directly: sessions, spend, crons, agents. |
 | [core-oss](https://github.com/michellzappa/core-oss) | Minimalist open-source CRM built with Next.js, Supabase and Tailwind. Designed to be extended with Claude Code. |
